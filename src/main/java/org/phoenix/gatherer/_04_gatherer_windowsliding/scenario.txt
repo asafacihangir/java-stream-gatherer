@@ -1,0 +1,1 @@
+Senaryo: Hisse senedi fiyatlarının hareketli ortalamalarını hesaplayıp al/sat sinyalleri üreteceksin.

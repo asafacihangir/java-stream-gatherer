@@ -1,0 +1,1 @@
+Senaryo: Bir bankanın kredi kartı işlemlerini takip eden ve her işlem sonrası bakiyeyi gösteren sistem.

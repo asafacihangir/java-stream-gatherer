@@ -1,0 +1,1 @@
+Senaryo: Bir seyahat uygulaması için farklı kaynaklardan (otel, uçak, hava durumu) paralel veri çekeceksin.

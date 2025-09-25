@@ -1,0 +1,1 @@
+Senaryo: Bir e-ticaret uygulamasında sepet hesaplaması yapacaksın. İndirimler, kargo ücreti ve vergi hesaplamaları var.

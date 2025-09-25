@@ -1,0 +1,1 @@
+Senaryo: Bir pazarlama kampanyası için binlerce müşteriye SMS göndereceksin. API limitleri yüzünden 100'er kişilik gruplar halinde göndermelisin.
